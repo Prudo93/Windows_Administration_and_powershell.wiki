@@ -12,3 +12,5 @@
 - [[09 · Paquets|09-Paquets-et-logiciels]]
 - [[10 · Scripts|10-Scripts-et-automatisation]]
 - [[11 · Scénarios|11-Scenarios-de-depannage]]
+- [[12 · Git|12-Git]]
+- [[13 · Active Directory|13-Active-Directory]]

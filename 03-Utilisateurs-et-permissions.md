@@ -49,6 +49,8 @@ Exemples : `755` = propriétaire tout, autres lecture/exécution. `644` = propri
 
 ## Active Directory (module RSAT requis)
 
+Voir la page complète : [[Active Directory|13-Active-Directory]].
+
 | Action | Commande PowerShell |
 |---|---|
 | Trouver un utilisateur | `Get-ADUser nom -Properties *` |

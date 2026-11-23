@@ -15,6 +15,8 @@ Aide-mémoire personnel pour le support informatique et l'administration systèm
 9. [[Paquets et logiciels|09-Paquets-et-logiciels]]
 10. [[Scripts et automatisation|10-Scripts-et-automatisation]]
 11. [[Scénarios de dépannage|11-Scenarios-de-depannage]]
+12. [[Git|12-Git]]
+13. [[Active Directory|13-Active-Directory]]
 
 ## Conventions
 
